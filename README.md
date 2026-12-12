@@ -36,7 +36,7 @@ A calculator app modeled after the in-game item *Yuuka's scientific calculator*.
 Google Pixel 9a にて実行。
 
 Standard calculator functions.
-Executed by Google pixel 9a.
+Executed by Google Pixel 9a.
 
 <img src="./img/Screenshot_20261212-234451.png" width="250">
 
@@ -44,7 +44,7 @@ Executed by Google pixel 9a.
 Google Pixel 9a にて実行。
 
 Graph plotting feature.
-Executed by Google pixel 9a.
+Executed by Google Pixel 9a.
 
 ## USAGE
 
@@ -55,4 +55,8 @@ Just as you see it.
 詳細は以下を参照。
 
 [usage.md](./usage.md)
+
+## TECH INFO
+
+[techinfo.md](./techinfo.md)
 
